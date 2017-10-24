@@ -1,5 +1,7 @@
 Welcome to the ExampleAgent wiki!
 
+Adapted from Genius Core Documentation and FAQ, prepared for the competition. 
+
 # Basics
 
 * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
