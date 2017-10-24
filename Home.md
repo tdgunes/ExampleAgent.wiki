@@ -3,6 +3,7 @@ Welcome to the ExampleAgent wiki!
 # Basics
 
 * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
+* [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
 
 # Fundamentals
 
