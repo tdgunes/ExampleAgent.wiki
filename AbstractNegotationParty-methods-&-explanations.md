@@ -1,5 +1,4 @@
-You can start implementing your agent from scratch, by using this (with ExampleAgent's strategy removed): 
-```java
+ ```java
 
 public class YourAgentsNameHere extends AbstractNegotiationParty {
     private final String description = "YourAgentsNameHere";
