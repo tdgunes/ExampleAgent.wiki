@@ -2,8 +2,6 @@ Welcome to the ExampleAgent wiki!
 
 Adapted from Genius Core Documentation and FAQ which was prepared for the competition. 
 
-Please [create an issue](https://github.com/tdgunes/ExampleAgent/issues), if you find any errors or you want a topic covered in this wiki.
-
 # Basics
 
 * [_Java Programming Cheatsheet_](https://introcs.cs.princeton.edu/java/11cheatsheet/)
