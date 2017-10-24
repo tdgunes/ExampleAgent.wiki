@@ -64,3 +64,4 @@ A preference profile based this specification can be:
     <reservation value="0.0"></reservation>
 </utility_space>
 ```
+To see the domains that are provided with Genius check [here](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/).
