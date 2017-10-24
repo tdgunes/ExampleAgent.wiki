@@ -7,7 +7,7 @@ Adapted from Genius Core Documentation and FAQ which was prepared for the compet
 * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
 * [Action Types](https://github.com/tdgunes/ExampleAgent/wiki/Action-Types)
 * [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
-* [AbstractNegotationParty Methods & Explanations](https://github.com/tdgunes/ExampleAgent/wiki/AbstractNegotationParty-methods-&-explanations) 
+* [AbstractNegotationParty Methods](https://github.com/tdgunes/ExampleAgent/wiki/AbstractNegotationParty-methods) 
 
 # Fundamentals
 
