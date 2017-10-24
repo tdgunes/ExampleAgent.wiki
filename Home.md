@@ -2,6 +2,8 @@ Welcome to the ExampleAgent wiki!
 
 # Fundamentals
 
-* How to generate a random bid?
+Here, you can find a couple of handy topics and code snippets to improve your agent:
 
+* [How to generate a random bid?](https://github.com/tdgunes/ExampleAgent/wiki/Generating-a-random-bid)
+* [How to change the content of a bid?](https://github.com/tdgunes/ExampleAgent/wiki/How-to-change-the-content-of-a-given-bid%3F)
 
