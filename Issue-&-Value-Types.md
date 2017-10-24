@@ -1,5 +1,3 @@
-Adapted from Genius Core Documentation: 
-
 # Issue and Value Types
 
 Class Issue represents a negotiation issue to be settled in a negotiation. Issues in a domain are identified by unique index field.
