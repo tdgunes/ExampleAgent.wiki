@@ -6,6 +6,7 @@ Adapted from Genius Core Documentation and FAQ which was prepared for the compet
 
 * [_Java Programming Cheatsheet_](https://introcs.cs.princeton.edu/java/11cheatsheet/)
 * [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Stacked-Alternating-Offers-Protocol)
+    * [Domains & Preference Profiles](https://github.com/tdgunes/ExampleAgent/wiki/Domains-&-Preference-Profiles)
     * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
     * [Action Types](https://github.com/tdgunes/ExampleAgent/wiki/Action-Types)
     * [Discount Factor & Reservation Value](https://github.com/tdgunes/ExampleAgent/wiki/Discount-Factor-&-Reservation-Value)
