@@ -4,7 +4,7 @@ Adapted from Genius Core Documentation and FAQ which was prepared for the compet
 
 # Basics
 
-* _[Java Programming Cheatsheet](https://introcs.cs.princeton.edu/java/11cheatsheet/)  _
+* [_Java Programming Cheatsheet_](https://introcs.cs.princeton.edu/java/11cheatsheet/)
 * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
 * [Action Types](https://github.com/tdgunes/ExampleAgent/wiki/Action-Types)
 * [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
