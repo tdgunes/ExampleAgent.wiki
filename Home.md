@@ -17,5 +17,6 @@ Here, you can find a couple of handy topics and code snippets to improve your ag
 
 * [How to generate a random bid?](https://github.com/tdgunes/ExampleAgent/wiki/Generating-a-random-bid)
 * [How to change the content of a bid?](https://github.com/tdgunes/ExampleAgent/wiki/Changing-the-content-of-a-given-bid)
+* [How to generate a random bid with a utility threshold?](https://github.com/tdgunes/ExampleAgent/wiki/Generating-a-random-bid-with-a-utility-threshold)
 
 
