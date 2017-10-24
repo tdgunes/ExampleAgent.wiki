@@ -18,8 +18,8 @@ The materials are adapted from mostly Genius Core Documentation and FAQs of [aut
 # FAQs
 
 * [How to generate a random bid?](https://github.com/tdgunes/ExampleAgent/wiki/Generating-a-random-bid)
-* [How to change the content of a bid?](https://github.com/tdgunes/ExampleAgent/wiki/Changing-the-content-of-a-given-bid)
 * [How to generate a random bid with a utility threshold?](https://github.com/tdgunes/ExampleAgent/wiki/Generating-a-random-bid-with-a-utility-threshold)
+* [How to change the content of a bid?](https://github.com/tdgunes/ExampleAgent/wiki/Changing-the-content-of-a-given-bid)
 * [How to keep track of time?](https://github.com/tdgunes/ExampleAgent/wiki/Keeping-track-of-time)
 
 
