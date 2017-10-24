@@ -10,15 +10,15 @@ This process is repeated in a turn taking clock-wise fashion until reaching an a
 
 ### Example Illustration: 
 
-Assume that there are three parties negotiating. The first party makes an offer (Offer A).   
+Assume that there are three parties negotiating. _The first party_ makes an offer (`Offer A`).   
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/1.png)
 
-The second party can accept this offer or make a counter offer or walk way. Let assume that she decides to make a counter offer (Offer B).
+_The second party_ can accept this offer or make a counter offer or walk way. Let assume that she decides to make a counter offer (`Offer B`).
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/2.png)
 
-Assume that third party and the first party accept the current offer on the negotiation table. Since they all agree on this offer (i.e. “Offer B” made by the second party), the negotiation ends with this offer.
+Assume that _third party_ and _the first party_ accept the current offer on the negotiation table. Since they all agree on this offer (i.e. `Offer B` made by the second party), the negotiation ends with this offer.
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/3.png)
 
