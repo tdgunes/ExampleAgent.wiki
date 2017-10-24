@@ -1,6 +1,6 @@
 Welcome to the ExampleAgent wiki!
 
-Adapted from Genius Core Documentation and FAQ, prepared for the competition. 
+Adapted from Genius Core Documentation and FAQ which was prepared for the competition. 
 
 # Basics
 
