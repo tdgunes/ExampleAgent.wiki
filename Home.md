@@ -6,6 +6,7 @@ Adapted from Genius Core Documentation and FAQ, prepared for the competition.
 
 * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
 * [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
+* [Starting from scratch](https://github.com/tdgunes/ExampleAgent/wiki/Starting-from-scratch) 
 
 # Fundamentals
 
