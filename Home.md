@@ -7,6 +7,7 @@ The materials are adapted from mostly Genius Core Documentation and FAQs of the 
 # Basics
 
 * [_Java Programming Cheatsheet_](https://introcs.cs.princeton.edu/java/11cheatsheet/)
+* [Setting Up Genius Environment *[Video]*](https://www.youtube.com/watch?v=ES_bpdRiSNM)
 * [Stacked Alternating Offers Protocol](https://github.com/tdgunes/ExampleAgent/wiki/Stacked-Alternating-Offers-Protocol)
     * [Domains & Preference Profiles](https://github.com/tdgunes/ExampleAgent/wiki/Domains-&-Preference-Profiles)
     * [Issue & Value Types](https://github.com/tdgunes/ExampleAgent/wiki/Issue-&-Value-Types)
