@@ -5,7 +5,7 @@ with each of these issues. So, let `bid = (i1, i2, i3 , i4)` be a particular bid
 ```fsharp
  u(i1, i2, i3, i4) = w1 * u(i1) + w2 * u(i2 ) + w3 · u(i3) + w4 * u(i4)
 ```
-To give an concrete example from Genius (_[preference profiles of ANAC2016/Caduceus](https://github.com/tdgunes/ExampleAgent/tree/master/genius/etc/templates/ANAC2016/Caduceus)_), think about a negotiation scenario in [a smart grid](https://en.wikipedia.org/wiki/Smart_grid) where agents are trying to come up an agreement on **price**, **amount** and **time** for the grid. Domain representation of this scenario can be (**[party_domain.xml](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party_domain.xml)**):
+To give an concrete example from Genius (_[preference profiles of ANAC2016/Caduceus](https://github.com/tdgunes/ExampleAgent/tree/master/genius/etc/templates/ANAC2016/Caduceus)_), think about a negotiation scenario where agents are trying to come up an agreement on items for a party. Domain representation of this scenario can be (**[party_domain.xml](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party_domain.xml)**):
 ```xml
 ...
 <objective index="0" etype="objective" type="objective" description="" name="Party">
@@ -47,7 +47,18 @@ To give an concrete example from Genius (_[preference profiles of ANAC2016/Caduc
 </objective>
 ...
 ```
-[A preference profile](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party1_utility.xml)* based this specification can be:
+A bid in this domain can be (as _Issue_ : _Value_ pairs):
+```
+bid = {
+Food: Handmade Food,
+Drinks: Beer Only,
+Invitations: Photo,
+Music: MP3,
+Clean-up: Water and Soap
+}
+```
+
+[A preference profile](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party1_utility.xml)* of an agent based this specification can be:
 ```xml
 ...
 <objective index="0" description="A preference profile" name="Party" type="objective" etype="objective">
@@ -95,6 +106,9 @@ To give an concrete example from Genius (_[preference profiles of ANAC2016/Caduc
 </objective>
 ...
 ```
+In this preference profile, Issue _**Drinks**_ is the important factor that affects the utility of the agent. Also particularly for Issue _**Drinks**_, according to this preference profile, agent favours _**Beer Only**_ more than other values(_`Non-Alcoholic`, `Handmade Cocktails`, `Catering`_). The least favourable item(s) in this case _**Non-Alcoholic**_ and _**Catering**_ options.
+
+
 To see the domains that are provided with Genius check [here](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/).
 
 _*: edited version of the file._
