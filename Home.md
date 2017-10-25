@@ -2,7 +2,7 @@ Welcome to the ExampleAgent wiki!
 
 Here, you can find a couple of handy topics and code snippets to start implementing your negotiating agent:
 
-The materials are adapted from mostly Genius Core Documentation and FAQs of [automated negotiating agents competition](http://web.tuat.ac.jp/~katfuji/ANAC2017/).  
+The materials are adapted from mostly Genius Core Documentation and FAQs of the annual [automated negotiating agents competition](http://web.tuat.ac.jp/~katfuji/ANAC2017/).  
 
 # Basics
 
