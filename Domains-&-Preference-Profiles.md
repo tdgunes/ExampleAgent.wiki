@@ -5,7 +5,7 @@ with each of these issues. So, let `bid = (i1, i2, i3 , i4)` be a particular bid
 ```fsharp
  u(i1, i2, i3, i4) = w1 * u(i1) + w2 * u(i2 ) + w3 · u(i3) + w4 * u(i4)
 ```
-To give an concrete example from Genius (_[preference profiles of a party domain](https://github.com/tdgunes/ExampleAgent/tree/master/genius/etc/templates/partydomain)_), think about a negotiation scenario where agents are trying to come up an agreement on items for a party. Domain representation of this scenario can be (**[party_domain.xml](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party_domain.xml)**):
+To give an concrete example from Genius (_[preference profiles of a party domain](https://github.com/tdgunes/ExampleAgent/tree/master/genius/etc/templates/partydomain)_), think about a negotiation scenario where agents are trying to come up an agreement on items for a party. Domain representation of this scenario can be (**[party_domain.xml*](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party_domain.xml)**):
 ```xml
 ...
 <objective index="0" etype="objective" type="objective" description="" name="Party">
