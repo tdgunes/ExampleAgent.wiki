@@ -1,6 +1,6 @@
 ## How does Stacked Alternating Offers Protocol for Multilateral Negotiation work?
 
-According to this protocol [#1], all of the participants around the table get a turn per round; turns are taken clock-wise around the table. The first party starts the negotiation with an offer that is observed by all others immediately. Whenever an offer is made the next party in line can take the following actions:
+According to this protocol [1], all of the participants around the table get a turn per round; turns are taken clock-wise around the table. The first party starts the negotiation with an offer that is observed by all others immediately. Whenever an offer is made the next party in line can take the following actions:
 
 1. **Make a counter offer** (_thus rejecting and overriding the previous offer_)
 2. **Accept the offer**
@@ -34,4 +34,4 @@ The agent always evaluate the last offer made during the negotiation and the fir
 **Round 2:**
 1. _Party 1_ can accept the `c2` or make a counter offer. Lets say accept then the negotiation ends with `c2`.
 
-[#1]: [Aydoğan R., Festen D., Hindriks K.V., Jonker C.M. (2017) Alternating Offers Protocols for Multilateral Negotiation. In: Fujita K. et al. (eds) Modern Approaches to Agent-based Complex Automated Negotiation. Studies in Computational Intelligence, vol 674. Springer, Cham](https://link.springer.com/chapter/10.1007/978-3-319-51563-2_10#citeas)
+[1]: [Aydoğan R., Festen D., Hindriks K.V., Jonker C.M. (2017) Alternating Offers Protocols for Multilateral Negotiation. In: Fujita K. et al. (eds) Modern Approaches to Agent-based Complex Automated Negotiation. Studies in Computational Intelligence, vol 674. Springer, Cham](https://link.springer.com/chapter/10.1007/978-3-319-51563-2_10#citeas)
