@@ -47,35 +47,54 @@ To give an concrete example from Genius (_[preference profiles of ANAC2016/Caduc
 </objective>
 ...
 ```
-A preference profile based this specification can be:
+[A preference profile](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party1_utility.xml)* based this specification can be:
 ```xml
-<utility_space>
-    <objective name="Smart_Grid" index="0" description="" etype="objective" type="objective">
-        <issue vtype="discrete" name="Price" index="1" etype="discrete" type="discrete">
-            <item evaluation="2" index="1" value="0-10 cent"></item>
-            <item evaluation="2" index="2" value="10-20 cent"></item>
-            <item evaluation="1" index="3" value="20-30 cent"></item>
-            <item evaluation="1" index="4" value="30-40 cent"></item>
-            <item evaluation="1" index="5" value="40-50 cent"></item>
-        </issue>
-        <issue vtype="discrete" name="Amount" index="2" etype="discrete" type="discrete">
-            <item evaluation="1" index="1" value="0-50 kw"></item>
-            <item evaluation="2" index="2" value="50-100 kw"></item>
-            <item evaluation="3" index="3" value="100-150 kw"></item>
-            <item evaluation="4" index="4" value="150-200 kw"></item>
-        </issue>
-        <issue vtype="discrete" name="Time" index="3" etype="discrete" type="discrete">
-            <item evaluation="3" index="1" value="00-06"></item>
-            <item evaluation="4" index="2" value="06-12"></item>
-            <item evaluation="1" index="3" value="12-18"></item>
-            <item evaluation="2" index="4" value="18-00"></item>
-        </issue>
-        <weight index="1" value="0.4666916452909337"></weight>
-        <weight index="2" value="0.17815636418679337"></weight>
-        <weight index="3" value="0.3551519905222729"></weight>
-    </objective>
-    <discount_factor value="1.0"></discount_factor>
-    <reservation value="0.0"></reservation>
-</utility_space>
+...
+<objective index="0" description="A preference profile" name="Party" type="objective" etype="objective">
+    <issue index="1" name="Food" type="discrete">
+        <item value="Chips and Nuts" evaluation="3"></item>
+        <item value="Finger-Food" evaluation="2"></item>
+        <item value="Handmade Food" evaluation="2"></item>
+        <item value="Catering" evaluation="1"></item>
+    </issue>
+    <issue index="2" name="Drinks" type="discrete">
+        <item value="Non-Alcoholic" evaluation="1"></item>
+        <item value="Beer Only"  evaluation="3"></item>
+        <item value="Handmade Cocktails"  evaluation="2"></item>
+        <item value="Catering" evaluation="1"></item>
+    </issue>
+    <issue index="3" name="Location" type="discrete" >
+        <item value="Party Tent"  evaluation="2"></item>
+        <item value="Your Dorm" evaluation="1"></item>
+        <item value="Party Room" evaluation="4"></item>
+        <item value="Ballroom" evaluation="3"></item>
+    </issue>
+    <issue index="4" name="Invitations" type="discrete">
+        <item value="Plain" evaluation="1"></item>
+        <item value="Photo" evaluation="3"></item>
+        <item value="Custom, Handmade" evaluation="4"></item>
+        <item value="Custom, Printed" evaluation="2"></item>
+    </issue>
+    <issue index="5" name="Music" type="discrete">
+        <item value="MP3" evaluation="2"></item>
+        <item value="DJ" evaluation="3"></item>
+        <item value="Band" evaluation="1"></item>
+    </issue>
+    <issue index="6" name="Cleanup" type="discrete">
+        <item value="Water and Soap" evaluation="2"></item>
+        <item value="Specialized Materials" evaluation="3"></item>
+        <item value="Special Equiment" evaluation="1"></item>
+        <item value="Hired Help" evaluation="1"></item>
+    </issue>
+    <weight index="1" value="0.19"></weight>
+    <weight index="2" value="0.28"></weight>
+    <weight index="3" value="0.19"></weight>
+    <weight index="4" value="0.05"></weight>
+    <weight index="5" value="0.19"></weight>
+    <weight index="6" value="0.10"></weight>
+</objective>
+...
 ```
 To see the domains that are provided with Genius check [here](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/).
+
+_*: edited version of the file._
