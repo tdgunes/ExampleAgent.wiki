@@ -1,5 +1,5 @@
 ## Option 1
-You can simply clone(or download as a zip archive) this repository (latest version of Genius 7.1.6 included) with version control system `git` by:
+You can simply clone(or [download as a zip archive](https://github.com/tdgunes/ExampleAgent/archive/master.zip)) this repository (latest version of Genius 7.1.6 included) with version control system `git` by:
 
 `git clone https://github.com/tdgunes/ExampleAgent.git`
 
