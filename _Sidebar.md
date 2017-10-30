@@ -20,3 +20,4 @@
 * [How to keep track of time in a negotiation session?](https://github.com/tdgunes/ExampleAgent/wiki/Keeping-track-of-time)
 * [How to get the maximum and minimum bid?](https://github.com/tdgunes/ExampleAgent/wiki/Getting-maximum-and-minimum-bid)
 * [How to iterate all bids in a domain?](https://github.com/tdgunes/ExampleAgent/wiki/Iterating-all-possible-bids-in-a-domain)
+* [How to access weights of each issue?](https://github.com/tdgunes/ExampleAgent/wiki/Accessing-weights-of-each-issue)
