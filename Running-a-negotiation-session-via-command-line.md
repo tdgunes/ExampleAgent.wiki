@@ -40,7 +40,7 @@ First you need to create an xml file which contains the details of a negotiation
 ```
 You can add multiple tournaments, different deadline and repeat configuration in this file.
 
-Then, you can run a negotiation via command line without Genius GUI by running this command:
+Then, you can run a negotiation session via command line without Genius GUI by running this command:
 `java -cp negosimulator.jar negotiator.xml.multipartyrunner.Runner multilateraltournament.xml`
 
 You should expect these outputs:
