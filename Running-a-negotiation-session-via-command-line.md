@@ -1,4 +1,4 @@
-First you need to edit the details of a negotiation session. An example xml file (`multilateraltournament.xml` can be:
+First you need to create an xml file which contains the details of a negotiation session. An example xml file (`multilateraltournament.xml` can be:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
