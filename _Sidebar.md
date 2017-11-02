@@ -1,5 +1,6 @@
 # [Home](https://github.com/tdgunes/ExampleAgent/wiki)
 
+
 # Basics
 
 * [_Java Programming Cheatsheet_](https://introcs.cs.princeton.edu/java/11cheatsheet/)
@@ -21,3 +22,4 @@
 * [How to get the maximum and minimum bid?](https://github.com/tdgunes/ExampleAgent/wiki/Getting-maximum-and-minimum-bid)
 * [How to iterate all bids in a domain?](https://github.com/tdgunes/ExampleAgent/wiki/Iterating-all-possible-bids-in-a-domain)
 * [How to access weights of each issue?](https://github.com/tdgunes/ExampleAgent/wiki/Accessing-weights-of-each-issue)
+* [How to run a negotiation session via command line?](https://github.com/tdgunes/ExampleAgent/wiki/Running-a-negotiation-session-via-command-line)
