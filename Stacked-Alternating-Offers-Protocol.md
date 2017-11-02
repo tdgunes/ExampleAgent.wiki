@@ -34,6 +34,10 @@ The agent always evaluate the last offer made during the negotiation and the fir
 **Round 2:**
 1. _Party 1_ can accept the `c2` or make a counter offer. Lets say accept then the negotiation ends with `c2`.
 
+## Related Questions
+
+* [How does a round finish, according to SAOP?](https://github.com/tdgunes/ExampleAgent/issues/6)
+
 ## References
 
 [1]: [Aydoğan R., Festen D., Hindriks K.V., Jonker C.M. (2017) Alternating Offers Protocols for Multilateral Negotiation. In: Fujita K. et al. (eds) Modern Approaches to Agent-based Complex Automated Negotiation. Studies in Computational Intelligence, vol 674. Springer, Cham](https://link.springer.com/chapter/10.1007/978-3-319-51563-2_10#citeas)
