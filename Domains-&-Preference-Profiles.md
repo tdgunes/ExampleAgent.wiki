@@ -21,7 +21,7 @@ To give an concrete example from Genius (_[preference profiles of a party domain
         <item index="3" value="Handmade Cocktails"></item>
         <item index="4" value="Catering"></item>
     </issue>
-    <issue index="3" etype="discrete" type="discrete" vtype="discrete" name="Location">
+    <issue index="3" type="discrete" name="Location">
         <item index="1" value="Party Tent"></item>
         <item index="2" value="Your Dorm"></item>
         <item index="3" value="Party Room"></item>
