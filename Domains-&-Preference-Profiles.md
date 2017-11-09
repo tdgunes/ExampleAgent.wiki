@@ -8,14 +8,14 @@ with each of these issues. So, let `bid = (i1, i2, i3 , i4)` be a particular bid
 To give an concrete example from Genius (_[preference profiles of a party domain](https://github.com/tdgunes/ExampleAgent/tree/master/genius/etc/templates/partydomain)_), think about a negotiation scenario where agents are trying to come up an agreement on items for a party. Domain representation of this scenario can be (**[party_domain.xml*](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/partydomain/party_domain.xml)**):
 ```xml
 ...
-<objective index="0" etype="objective" type="objective" description="" name="Party">
-    <issue index="1" etype="discrete" type="discrete" vtype="discrete" name="Food">
+<objective index="0" name="Party">
+    <issue index="1" type="discrete" name="Food">
         <item index="1" value="Chips and Nuts"></item>
         <item index="2" value="Finger-Food"></item>
         <item index="3" value="Handmade Food"></item>
         <item index="4" value="Catering"></item>
     </issue>
-    <issue index="2" etype="discrete" type="discrete" vtype="discrete" name="Drinks">
+    <issue index="2" type="discrete" name="Drinks">
         <item index="1" value="Non-Alcoholic"></item>
         <item index="2" value="Beer Only"></item>
         <item index="3" value="Handmade Cocktails"></item>
@@ -27,18 +27,18 @@ To give an concrete example from Genius (_[preference profiles of a party domain
         <item index="3" value="Party Room"></item>
         <item index="4" value="Ballroom"></item>
     </issue>
-    <issue index="4" etype="discrete" type="discrete" vtype="discrete" name="Invitations">
+    <issue index="4" type="discrete" name="Invitations">
         <item index="1" value="Plain"></item>
         <item index="2" value="Photo"></item>
         <item index="3" value="Custom, Handmade"></item>
         <item index="4" value="Custom, Printed"></item>
     </issue>
-    <issue index="5" etype="discrete" type="discrete" vtype="discrete" name="Music">
+    <issue index="5" type="discrete" name="Music">
         <item index="1" value="MP3"></item>
         <item index="2" value="DJ"></item>
         <item index="3" value="Band"></item>
     </issue>
-    <issue index="6" etype="discrete" type="discrete" vtype="discrete" name="Cleanup">
+    <issue index="6" type="discrete" name="Cleanup">
         <item index="1" value="Water and Soap"></item>
         <item index="2" value="Specialized Materials"></item>
         <item index="3" value="Special Equiment"></item>
