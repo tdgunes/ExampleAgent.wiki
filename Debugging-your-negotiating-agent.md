@@ -16,7 +16,7 @@ Rather than using `System.out.println(someVariable)` or logging variables to a t
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/debug/4.png)
 
-5. After adding breakpoints (or debugging rules), run Genius in debug mode as shown below:
+5. After adding breakpoints (or/and debugging rules), run Genius in debug mode as shown below:
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/debug/5.png)
 
