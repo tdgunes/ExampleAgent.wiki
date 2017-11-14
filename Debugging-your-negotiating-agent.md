@@ -1,4 +1,8 @@
-Rather than using `System.out.println(someVariable)` or logging variables to a text file, you can use the debug mode of your IDE. Specifically in Intellij, you need to add a new `run configuration` to your project:
+Rather than using `System.out.println(someVariable)` or logging variables to a text file, you can use the debug mode of your IDE. 
+
+## Using Intellij CE/IDEA
+
+Specifically in Intellij, you need to add a new `run configuration` to your project:
 
 1. Click `Select Run/Debug Configuration`, then `Edit Configuration`.
 
@@ -20,3 +24,6 @@ Rather than using `System.out.println(someVariable)` or logging variables to a t
 
 ![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/debug/5.png)
 
+## Using Eclipse (Neon or higher)
+
+You can find the steps in the [official GENIUS manual](https://ii.tudelft.nl/genius/sites/default/files/userguide.pdf) in the appendix section. 
