@@ -1,4 +1,4 @@
-You can access the evaluation of a discrete value by:
+You can access the evaluation of all discrete values of all discrete issues (and the weights of issues) by:
 
 ```java
 AbstractUtilitySpace utilitySpace = info.getUtilitySpace();
@@ -42,13 +42,13 @@ Evaluation(getEvaluation): 0.3333333333333333
 Evaluation(getValue): 1
 ```
 
-A bid for `Food` issue having the `Handmade Food` value, is the best option in terms of the preference profile that the agent received. As the example given the basics:
+A bid for `Food` issue having the `Handmade Food` value, is the best option in terms of the preference profile that the agent received. As stated in the `Basics`, to calculate the utility of a bid:
 
 ```
  u(i1, i2, i3, i4) = w1 * u(i1) + w2 * u(i2 ) + w3 · u(i3) + w4 * u(i4)
 ```
 
-Let's assume that `i1` is `Food`. Then `w1` is `0.19` and `u(i1)` is `0.66`. 
+More concretely, it can be seen that for example: Let's say `i1` is  `Food`. Then `w1` is going to be `0.19` and `u(i1)` is going to be `0.66`, according to this preference profile.  
 
 
 
