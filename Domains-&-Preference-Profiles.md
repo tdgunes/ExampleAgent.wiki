@@ -109,6 +109,13 @@ Clean-up: Water and Soap
 ```
 In this preference profile, Issue _**Drinks**_ is the important factor that affects the utility of the agent. Also particularly for Issue _**Drinks**_, according to this preference profile, agent favours _**Beer Only**_ more than other values(_`Non-Alcoholic`, `Handmade Cocktails`, `Catering`_). The least favourable item(s) in this case _**Non-Alcoholic**_ and _**Catering**_ options.
 
+**It is important to note that**, the `evaluation` attribute does not necessarily always mean a preference order. The attribute can be sometimes `10,25,100` or `0.4,0.1`. If one or more utilities are more than `1.0`. This equation is used calculating the total utility of an offer:
+
+![](https://raw.githubusercontent.com/tdgunes/ExampleAgent/master/wiki/equation.png)
+
+If all utilities are less or equal to `1.0`, then there is no normalization step. They are used as it is. For more about this, check the javadoc about `EvaluatorDiscrete` class. 
+
+To access these values, take a look at [this page](https://github.com/tdgunes/ExampleAgent/wiki/Accessing-the-evaluation-of-a-value). 
 
 To see the domains that are provided with Genius check [here](https://github.com/tdgunes/ExampleAgent/blob/master/genius/etc/templates/).
 
