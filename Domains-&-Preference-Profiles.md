@@ -52,6 +52,7 @@ A bid in this domain can be (as _Issue_ : _Value_ pairs):
 bid = {
 Food: Handmade Food,
 Drinks: Beer Only,
+Location: Party Room,
 Invitations: Photo,
 Music: MP3,
 Clean-up: Water and Soap
