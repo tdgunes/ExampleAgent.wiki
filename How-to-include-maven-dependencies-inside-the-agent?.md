@@ -1,0 +1,1 @@
+For the time being, for Intellij, have a look at [this branch](https://github.com/tdgunes/ExampleAgent/tree/maven). Also read this [README.md](https://github.com/tdgunes/ExampleAgent/blob/maven/README.md).
