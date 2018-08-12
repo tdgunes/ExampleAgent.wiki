@@ -31,5 +31,5 @@ The materials are adapted from mostly Genius Core Documentation and FAQs of the 
 * [How to run a negotiation session via command line?](https://github.com/tdgunes/ExampleAgent/wiki/Running-a-negotiation-session-via-command-line)
 * [How to debug your agent?](https://github.com/tdgunes/ExampleAgent/wiki/Debugging-your-negotiating-agent)
 
-## Questions Answered from previous years
+## Questions from Previous Years
 * [Fall 2017: Genius 7.1.7](https://github.com/tdgunes/ExampleAgent/issues?utf8=%E2%9C%93&q=is%3Aclosed+is%3Aissue+label%3Afall2017-genius-7.1.7+)
