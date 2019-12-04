@@ -23,6 +23,7 @@
 * [How to access the evaluation of a value?](https://github.com/tdgunes/ExampleAgent/wiki/Accessing-the-evaluation-of-a-value)
 
 ## Organizational 
+* [How to use libraries (add dependencies) to my agent with IntelliJ and create a JAR package?](https://github.com/tdgunes/ExampleAgent/wiki/How-to-use-libraries-(add-dependencies)-to-my-agent-with-IntelliJ-and-create-a-JAR-package%3F)
 * [How to add maven dependencies?](https://github.com/tdgunes/ExampleAgent/wiki/How-to-include-maven-dependencies-inside-the-agent%3F)
 * [How to run a negotiation session via command line?](https://github.com/tdgunes/ExampleAgent/wiki/Running-a-negotiation-session-via-command-line)
 * [How to debug your agent?](https://github.com/tdgunes/ExampleAgent/wiki/Debugging-your-negotiating-agent)
