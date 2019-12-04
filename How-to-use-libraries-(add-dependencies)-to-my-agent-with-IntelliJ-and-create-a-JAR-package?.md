@@ -54,7 +54,7 @@ java -cp genius-9.1.12.jar:group1.jar genius.cli.Runner multilateraltournament.x
 
 4. Verify that tournament setup works without any exceptions
 
-**If you are getting exceptions, because of your Java version is not 1.8**, in Ubuntu you can simply switch between default Java compiler by executing these commands:
+**If you are getting exceptions, because of your default Java compiler's version is not 1.8**, in Ubuntu you can simply switch between default Java compiler by executing these commands:
 
 ```
 java -version
